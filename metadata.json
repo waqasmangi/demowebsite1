@@ -1,0 +1,7 @@
+{
+  "name": "Ellis Plumbing & Heating - 3D Experience",
+  "description": "A high-end, 3D-interactive landing page for a plumbing and heating service featuring a diagnostic AI assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
